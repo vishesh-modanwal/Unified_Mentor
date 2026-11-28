@@ -1,0 +1,121 @@
+cluster,segment_name,country,region,buyer_count,percentage
+0,Lower-Value Property Profile,Australia,New South Wales,8,0.8238928939237898
+0,Lower-Value Property Profile,Australia,Queensland,4,0.4119464469618949
+0,Lower-Value Property Profile,Australia,Victoria,7,0.7209062821833162
+0,Lower-Value Property Profile,Australia,Western Australia,5,0.5149330587023687
+0,Lower-Value Property Profile,Belgium,Brussels,5,0.5149330587023687
+0,Lower-Value Property Profile,Belgium,Flanders,8,0.8238928939237898
+0,Lower-Value Property Profile,Belgium,Wallonia,8,0.8238928939237898
+0,Lower-Value Property Profile,Canada,Alberta,18,1.8537590113285274
+0,Lower-Value Property Profile,Canada,British Columbia,8,0.8238928939237898
+0,Lower-Value Property Profile,Canada,Manitoba,8,0.8238928939237898
+0,Lower-Value Property Profile,Canada,Ontario,6,0.6179196704428425
+0,Lower-Value Property Profile,Canada,Quebec,6,0.6179196704428425
+0,Lower-Value Property Profile,Denmark,Central Denmark,1,0.10298661174047373
+0,Lower-Value Property Profile,Denmark,North Denmark,2,0.20597322348094746
+0,Lower-Value Property Profile,Denmark,Zealand,1,0.10298661174047373
+0,Lower-Value Property Profile,France,Brittany,5,0.5149330587023687
+0,Lower-Value Property Profile,France,Ile-de-France,6,0.6179196704428425
+0,Lower-Value Property Profile,France,Normandy,3,0.30895983522142123
+0,Lower-Value Property Profile,France,Occitanie,5,0.5149330587023687
+0,Lower-Value Property Profile,France,Provence,8,0.8238928939237898
+0,Lower-Value Property Profile,Germany,Bavaria,5,0.5149330587023687
+0,Lower-Value Property Profile,Germany,Berlin,8,0.8238928939237898
+0,Lower-Value Property Profile,Germany,Hamburg,11,1.132852729145211
+0,Lower-Value Property Profile,Germany,Hesse,3,0.30895983522142123
+0,Lower-Value Property Profile,Germany,North Rhine-Westphalia,3,0.30895983522142123
+0,Lower-Value Property Profile,Mexico,Baja California,4,0.4119464469618949
+0,Lower-Value Property Profile,Mexico,Jalisco,6,0.6179196704428425
+0,Lower-Value Property Profile,Mexico,Mexico City,4,0.4119464469618949
+0,Lower-Value Property Profile,Mexico,Nuevo Leon,5,0.5149330587023687
+0,Lower-Value Property Profile,Mexico,Puebla,6,0.6179196704428425
+0,Lower-Value Property Profile,Russia,Krasnodar Krai,7,0.7209062821833162
+0,Lower-Value Property Profile,Russia,Moscow Oblast,1,0.10298661174047373
+0,Lower-Value Property Profile,Russia,Novosibirsk,3,0.30895983522142123
+0,Lower-Value Property Profile,Russia,Saint Petersburg,4,0.4119464469618949
+0,Lower-Value Property Profile,Russia,Tatarstan,3,0.30895983522142123
+0,Lower-Value Property Profile,UK,England,15,1.544799176107106
+0,Lower-Value Property Profile,UK,Northern Ireland,12,1.235839340885685
+0,Lower-Value Property Profile,UK,Scotland,11,1.132852729145211
+0,Lower-Value Property Profile,UK,Wales,8,0.8238928939237898
+0,Lower-Value Property Profile,USA,Arizona,48,4.94335736354274
+0,Lower-Value Property Profile,USA,California,293,30.175077239958803
+0,Lower-Value Property Profile,USA,Colorado,67,6.90010298661174
+0,Lower-Value Property Profile,USA,Florida,19,1.956745623069001
+0,Lower-Value Property Profile,USA,Georgia,22,2.265705458290422
+0,Lower-Value Property Profile,USA,Nevada,64,6.591143151390319
+0,Lower-Value Property Profile,USA,New York,23,2.368692070030896
+0,Lower-Value Property Profile,USA,Ohio,13,1.3388259526261586
+0,Lower-Value Property Profile,USA,Oregon,45,4.634397528321318
+0,Lower-Value Property Profile,USA,Texas,30,3.089598352214212
+0,Lower-Value Property Profile,USA,Utah,41,4.222451081359424
+0,Lower-Value Property Profile,USA,Virginia,33,3.398558187435633
+0,Lower-Value Property Profile,USA,Washington,32,3.2955715756951593
+1,Higher-Value Property Profile,Australia,New South Wales,5,0.5102040816326531
+1,Higher-Value Property Profile,Australia,South Australia,3,0.30612244897959184
+1,Higher-Value Property Profile,Australia,Victoria,6,0.6122448979591837
+1,Higher-Value Property Profile,Australia,Western Australia,1,0.10204081632653061
+1,Higher-Value Property Profile,Belgium,Brussels,6,0.6122448979591837
+1,Higher-Value Property Profile,Belgium,Flanders,8,0.8163265306122449
+1,Higher-Value Property Profile,Belgium,Wallonia,7,0.7142857142857143
+1,Higher-Value Property Profile,Canada,Alberta,9,0.9183673469387756
+1,Higher-Value Property Profile,Canada,British Columbia,12,1.2244897959183674
+1,Higher-Value Property Profile,Canada,Manitoba,7,0.7142857142857143
+1,Higher-Value Property Profile,Canada,Ontario,3,0.30612244897959184
+1,Higher-Value Property Profile,Canada,Quebec,7,0.7142857142857143
+1,Higher-Value Property Profile,Denmark,Capital Region,5,0.5102040816326531
+1,Higher-Value Property Profile,Denmark,North Denmark,2,0.20408163265306123
+1,Higher-Value Property Profile,Denmark,Southern Denmark,3,0.30612244897959184
+1,Higher-Value Property Profile,Denmark,Zealand,1,0.10204081632653061
+1,Higher-Value Property Profile,France,Brittany,11,1.1224489795918366
+1,Higher-Value Property Profile,France,Ile-de-France,8,0.8163265306122449
+1,Higher-Value Property Profile,France,Normandy,1,0.10204081632653061
+1,Higher-Value Property Profile,France,Occitanie,3,0.30612244897959184
+1,Higher-Value Property Profile,France,Provence,2,0.20408163265306123
+1,Higher-Value Property Profile,Germany,Bavaria,7,0.7142857142857143
+1,Higher-Value Property Profile,Germany,Berlin,3,0.30612244897959184
+1,Higher-Value Property Profile,Germany,Hamburg,5,0.5102040816326531
+1,Higher-Value Property Profile,Germany,Hesse,4,0.40816326530612246
+1,Higher-Value Property Profile,Germany,North Rhine-Westphalia,6,0.6122448979591837
+1,Higher-Value Property Profile,Mexico,Baja California,3,0.30612244897959184
+1,Higher-Value Property Profile,Mexico,Jalisco,3,0.30612244897959184
+1,Higher-Value Property Profile,Mexico,Mexico City,3,0.30612244897959184
+1,Higher-Value Property Profile,Mexico,Nuevo Leon,5,0.5102040816326531
+1,Higher-Value Property Profile,Mexico,Puebla,1,0.10204081632653061
+1,Higher-Value Property Profile,Russia,Krasnodar Krai,3,0.30612244897959184
+1,Higher-Value Property Profile,Russia,Moscow Oblast,2,0.20408163265306123
+1,Higher-Value Property Profile,Russia,Novosibirsk,2,0.20408163265306123
+1,Higher-Value Property Profile,Russia,Saint Petersburg,6,0.6122448979591837
+1,Higher-Value Property Profile,Russia,Tatarstan,5,0.5102040816326531
+1,Higher-Value Property Profile,UK,England,13,1.3265306122448979
+1,Higher-Value Property Profile,UK,Northern Ireland,12,1.2244897959183674
+1,Higher-Value Property Profile,UK,Scotland,12,1.2244897959183674
+1,Higher-Value Property Profile,UK,Wales,9,0.9183673469387756
+1,Higher-Value Property Profile,USA,Arizona,59,6.020408163265306
+1,Higher-Value Property Profile,USA,California,317,32.3469387755102
+1,Higher-Value Property Profile,USA,Colorado,51,5.204081632653061
+1,Higher-Value Property Profile,USA,Florida,28,2.857142857142857
+1,Higher-Value Property Profile,USA,Georgia,12,1.2244897959183674
+1,Higher-Value Property Profile,USA,Nevada,73,7.448979591836736
+1,Higher-Value Property Profile,USA,New York,26,2.6530612244897958
+1,Higher-Value Property Profile,USA,Ohio,11,1.1224489795918366
+1,Higher-Value Property Profile,USA,Oregon,48,4.8979591836734695
+1,Higher-Value Property Profile,USA,Texas,25,2.5510204081632653
+1,Higher-Value Property Profile,USA,Utah,46,4.6938775510204085
+1,Higher-Value Property Profile,USA,Virginia,28,2.857142857142857
+1,Higher-Value Property Profile,USA,Washington,41,4.183673469387755
+1,Higher-Value Property Profile,USA,Wyoming,1,0.10204081632653061
+2,Multi-Property High-Accumulation Profile,Belgium,Brussels,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,Canada,Quebec,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,France,Ile-de-France,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,Germany,North Rhine-Westphalia,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,UK,England,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,UK,Scotland,2,4.081632653061225
+2,Multi-Property High-Accumulation Profile,USA,Arizona,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,USA,California,23,46.93877551020408
+2,Multi-Property High-Accumulation Profile,USA,Florida,3,6.122448979591836
+2,Multi-Property High-Accumulation Profile,USA,Kansas,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,USA,Nevada,6,12.244897959183673
+2,Multi-Property High-Accumulation Profile,USA,Oregon,3,6.122448979591836
+2,Multi-Property High-Accumulation Profile,USA,Texas,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,USA,Virginia,4,8.16326530612245

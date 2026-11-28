@@ -1,0 +1,7 @@
+cluster,segment_name,acquisition_purpose,buyer_count,percentage
+0,Lower-Value Property Profile,Home,663,68.2801235839341
+0,Lower-Value Property Profile,Investment,308,31.71987641606591
+1,Higher-Value Property Profile,Home,690,70.40816326530613
+1,Higher-Value Property Profile,Investment,290,29.591836734693878
+2,Multi-Property High-Accumulation Profile,Home,32,65.3061224489796
+2,Multi-Property High-Accumulation Profile,Investment,17,34.69387755102041

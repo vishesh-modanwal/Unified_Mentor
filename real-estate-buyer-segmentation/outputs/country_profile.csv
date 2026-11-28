@@ -1,0 +1,27 @@
+cluster,segment_name,country,buyer_count,percentage
+0,Lower-Value Property Profile,Australia,24,2.47167868177137
+0,Lower-Value Property Profile,Belgium,21,2.1627188465499483
+0,Lower-Value Property Profile,Canada,46,4.737384140061792
+0,Lower-Value Property Profile,Denmark,4,0.4119464469618949
+0,Lower-Value Property Profile,France,27,2.780638516992791
+0,Lower-Value Property Profile,Germany,30,3.089598352214212
+0,Lower-Value Property Profile,Mexico,25,2.5746652935118437
+0,Lower-Value Property Profile,Russia,18,1.8537590113285274
+0,Lower-Value Property Profile,UK,46,4.737384140061792
+0,Lower-Value Property Profile,USA,730,75.18022657054583
+1,Higher-Value Property Profile,Australia,15,1.530612244897959
+1,Higher-Value Property Profile,Belgium,21,2.142857142857143
+1,Higher-Value Property Profile,Canada,38,3.877551020408163
+1,Higher-Value Property Profile,Denmark,11,1.1224489795918366
+1,Higher-Value Property Profile,France,25,2.5510204081632653
+1,Higher-Value Property Profile,Germany,25,2.5510204081632653
+1,Higher-Value Property Profile,Mexico,15,1.530612244897959
+1,Higher-Value Property Profile,Russia,18,1.8367346938775513
+1,Higher-Value Property Profile,UK,46,4.6938775510204085
+1,Higher-Value Property Profile,USA,766,78.16326530612245
+2,Multi-Property High-Accumulation Profile,Belgium,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,Canada,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,France,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,Germany,1,2.0408163265306123
+2,Multi-Property High-Accumulation Profile,UK,3,6.122448979591836
+2,Multi-Property High-Accumulation Profile,USA,42,85.71428571428571
